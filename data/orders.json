@@ -1,0 +1,16 @@
+[
+  {
+    "id": "830cc6fb-13f6-43f2-8336-68e243419b0a",
+    "customer_name": "李",
+    "items": [
+      {
+        "menu_item_id": "menu-004-drink",
+        "name": "鸭屎香柠檬茶",
+        "unit_price": 16.0,
+        "quantity": 1
+      }
+    ],
+    "total_amount": 16.0,
+    "created_at": "2026-05-06T11:43:40.182232"
+  }
+]

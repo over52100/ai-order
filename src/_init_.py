@@ -1,0 +1,1 @@
+"""AI ordering project package."""

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "menu-001-noodle",
+    "name": "招牌红烧牛肉面",
+    "category": "面食",
+    "price": 32.0,
+    "description": "牛骨熬制汤底，大块卤牛肉，配青菜与酸菜。",
+    "tags": ["推荐", "热销", "微辣"],
+    "available": true
+  },
+  {
+    "id": "menu-002-rice",
+    "name": "香菇滑鸡饭",
+    "category": "米饭",
+    "price": 26.0,
+    "description": "嫩滑鸡腿肉配鲜香菇与酱汁盖饭，清淡不油腻。",
+    "tags": ["清淡", "午餐"],
+    "available": true
+  },
+  {
+    "id": "menu-003-salad",
+    "name": "藜麦蔬菜沙拉",
+    "category": "轻食",
+    "price": 22.0,
+    "description": "藜麦、生菜、小番茄、玉米粒，油醋汁。",
+    "tags": ["素食", "低脂"],
+    "available": true
+  },
+  {
+    "id": "menu-004-drink",
+    "name": "鸭屎香柠檬茶",
+    "category": "饮品",
+    "price": 16.0,
+    "description": "凤凰单丛茶底，手打香水柠檬，少糖可选。",
+    "tags": ["冰饮", "解腻"],
+    "available": true
+  },
+  {
+    "id": "menu-005-dessert",
+    "name": "焦糖布丁",
+    "category": "甜品",
+    "price": 12.0,
+    "description": "嫩滑鸡蛋布丁，表层焦糖脆壳。",
+    "tags": ["甜品"],
+    "available": true
+  }
+]
