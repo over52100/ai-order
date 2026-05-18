@@ -1,0 +1,8 @@
+langchain-chroma==0.1.0
+langchain-core==0.1.32
+langchain-openai==0.1.2.1
+gradio==4.13.0
+chromadb
+python-dotenv
+pydantic
+openai
